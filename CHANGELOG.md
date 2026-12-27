@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+README.md update
+
 ## 1.0.0 — Initial release
 
 The first public release of the Trump Developer Add-on.

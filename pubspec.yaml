@@ -1,6 +1,6 @@
 name: trump
 description: A satirical developer add-on with randomized Trump quotes and pixel art.
-version: 1.0.0
+version: 1.0.1
 homepage: https://pub.dev/packages/trump
 
 environment:
