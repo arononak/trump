@@ -15,7 +15,7 @@
 
 | Light theme | Dark theme |
 | --- | --- |
-| <img src="screenshots/trump-light.png" alt="Trump tip in light theme" width="320"> | <img src="screenshots/trump-dark.png" alt="Trump tip in dark theme" width="320"> |
+| <img src="https://github.com/arononak/trump/blob/main/screenshots/trump-light.png?raw=true" alt="Trump tip in light theme" width="320"> | <img src="https://github.com/arononak/trump/blob/main/screenshots/trump-dark.png?raw=true" alt="Trump tip in dark theme" width="320"> |
 
 The overlay floats above the current route, types its quote like a chat message,
 and disappears automatically. It uses the app locale for English or Polish
