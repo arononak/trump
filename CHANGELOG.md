@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+pubspec.yaml update
+
 ## 1.0.1
 
 README.md update
